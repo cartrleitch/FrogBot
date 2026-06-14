@@ -16,8 +16,7 @@ def main():
     # sets up logging to both file and console with rotation
     logging.basicConfig(level=logging.INFO,
                         format='%(asctime)s - [%(levelname)s] - %(message)s',
-                        handlers=[RotatingFileHandler('bot.log', maxBytes=5*1024*1024, backupCount=2),
-                                  logging.StreamHandler()])
+                        handlers=[RotatingFileHandler('bot.log', maxBytes=5*1024*1024, backupCount=2)])
     log = logging.getLogger('discord')
     log.setLevel(logging.INFO)
 
