@@ -264,12 +264,15 @@ def main():
         await tree.sync(guild=None)
         log.info("Reddy")
         log.info("-------------")
+    @client.event
     async def on_disconnect():
         """prints message when bot disconnects from Discord"""
         log.info("Disconnected")
+    @client.event
     async def on_resumed():
         """prints message when bot resumes connection to Discord after a disconnect"""
         log.info("Resumed")
+    @client.event
     async def on_error(event, *args, **kwargs):
         """logs error and event that caused it"""
         log.error(f"Error in event {event}: {args} {kwargs}")
@@ -629,6 +632,7 @@ def main():
         client.run(TOKEN)
     except Exception as err:
         log.error(f'Error running client: {err}')
+        raise
 
 
 if __name__ == '__main__':
