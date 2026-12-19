@@ -36,6 +36,7 @@ def main():
     # allows token to be stored in ENV file securely
     load_dotenv()
     TOKEN = os.getenv('DISCORD_TOKEN')
+    ESV_API_TOKEN = os.getenv('ENV_API_TOKEN')
 
     # defines client intents and commands
     client = discord.Client(intents=intents, command_prefix='!')
@@ -493,7 +494,7 @@ def main():
         }
 
         headers = {
-            'Authorization': 'Token da90257ec00eada8ecd51aa981b8a26c75512525'
+            'Authorization': f'Token {ESV_API_TOKEN}'
         }
 
         try:
