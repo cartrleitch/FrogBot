@@ -12,6 +12,8 @@ Discord bot that can do some fun and random things.
 | /noarchivefrog | Stops archiving all messages in the current channel |
 | /erasearchive | Erases archive.txt |
 | Record player |
+| /startrecord | Bot joins the user's voice channel and begins playing audio from record player connected to host computer |
+| /stoprecord | Stops playing audio from connected record player |
 | Bible |
 | /verse *verse(s)* *version(ESV or KJV)* | Responds with desired Bible verse or verses from ESV or KJV (default is KJV) |
 | /randomverse | Responds with a random Bible verse |
