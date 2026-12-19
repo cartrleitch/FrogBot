@@ -39,5 +39,12 @@ in .env file at root
 | TOKEN | Discord bot token |
 | ESV_API_TOKEN | ESV API authorization token to use ESV API |
 
+### 3. Run app
+If on Windows:
+./main.py
+
+If on Linux:
+./mainPi.py
+
 ## Notes
 mainPI.py is for Linux only. The difference is that it has the playrecord and stoprecord commands fully implemented to play audio from a record player.
