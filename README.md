@@ -27,5 +27,17 @@ Discord bot that can do some fun and random things.
 | /stopfrog | Bot stops reacting  to all messages with 🐸 |
 | /repost | Bot sends the message you input |
 
+## Install and Setup
+
+### 1. Clone repo
+git clone https://github.com/cartrleitch/FrogBot.git
+
+### 2. Setup environment variables
+in .env file at root
+| Variable | Description |
+| -- | -- |
+| TOKEN | Discord bot token |
+| ESV_API_TOKEN | ESV API authorization token to use ESV API |
+
 ## Notes
 mainPI.py is for Linux only. The difference is that it has the playrecord and stoprecord commands fully implemented to play audio from a record player.
