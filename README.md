@@ -14,17 +14,16 @@ Discord bot that can do some fun and random things.
 | Record player |
 | Bible |
 | /verse *verse(s)* *version(ESV or KJV)* | Responds with desired Bible verse or verses from ESV or KJV (default is KJV) |
-| /randomverse | Archives all messages in the current channel and stores them in a text file |
+| /randomverse | Responds with a random Bible verse |
 | Fun |
 | /getrandommessage *channel_name*| Responds with a random message from the current channel or specific channel |
-| /allarchivefrog | Archives all messages in the current channel and stores them in a text file |
-| /allarchivefrog | Archives all messages in the current channel and stores them in a text file |
-| /allarchivefrog | Archives all messages in the current channel and stores them in a text file |
-| /allarchivefrog | Archives all messages in the current channel and stores them in a text file |
-| /allarchivefrog | Archives all messages in the current channel and stores them in a text file |
-| /allarchivefrog | Archives all messages in the current channel and stores them in a text file |
-| /allarchivefrog | Archives all messages in the current channel and stores them in a text file |
-| /allarchivefrog | Archives all messages in the current channel and stores them in a text file |
+| /fungame *channel_name* | Starts random message game where the bot posts a random message from the chat and users must type the username of who they think sent it originally |
+| /henlo | Bot responds "fren" |
+| /fren | Bot responds "henlo" |
+| /frog | Bot sends 🐸 |
+| /startfrog | Bot starts reacting  to all messages with 🐸 |
+| /stopfrog | Bot stops reacting  to all messages with 🐸 |
+| /repost | Bot sends the message you input |
 
 ## Notes
 mainPI.py is for Linux only. The difference is that it has the playrecord and stoprecord commands fully implemented to play audio from a record player.
